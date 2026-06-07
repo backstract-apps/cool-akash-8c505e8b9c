@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cool-akash-8c505e8b9c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: cool-akash-8c505e8b9c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
